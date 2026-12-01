@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Crop off",
+    "description": "Disables the Agent Crop ledger before it mounts: no crop_* tools, no crop protocol in the system prompt, no reminder injection, no crop-retro skill and no sidebar panel. Install after agent-crop-dsh; uninstall this bundle to bring Crop back. Local records under ~/.agentcrop/data are left untouched."
+  }
+}

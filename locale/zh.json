@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "关闭 Crop",
+    "description": "在挂载前禁用 Agent Crop 台账：不再有 crop_* 工具、系统提示中的 crop 协议、提醒注入、crop-retro 技能和侧边栏面板。请在 agent-crop-dsh 之后安装；卸载此 bundle 即可恢复。~/.agentcrop/data 下的本地记录保持不动。"
+  }
+}

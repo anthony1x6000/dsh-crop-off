@@ -1,0 +1,36 @@
+{
+  "name": "dsh-crop-off",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Disables the agent-crop-dsh ledger in DeepSeek Harness: no crop_* tools, protocol injection, reminders, or sidebar panel.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "agent-crop",
+    "crop"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

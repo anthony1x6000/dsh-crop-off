@@ -1,0 +1,11 @@
+# dsh-crop-off bundle patch.
+#
+# The agent-crop-dsh bundle inserts its host row with this id. Replacing the
+# row with disabled: true keeps the plugin from mounting at all, so the ledger
+# contributes nothing: no crop_* tools, no crop protocol in the system prompt,
+# no reminder injection, no crop-retro skill and no sidebar panel.
+#
+# The package and its local records (~/.agentcrop) stay on disk. Remove this
+# bundle, or disable it in Plugins, to mount Agent Crop again.
+- id: agent-crop-dsh
+  disabled: true
